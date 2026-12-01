@@ -1,90 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-11-30 20:54:47Z
+ * Last Updated: 2026-12-01 14:52:45Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401875019",
-    "slug": "cagliari-vs-ac-milan",
-    "tournament": "Serie A",
-    "flag": "img/flags/it.svg",
-    "homeTeam": "Cagliari",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-    "awayTeam": "AC Milan",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-    "utcKickoff": "2026-11-30T19:45Z",
-    "status": "LIVE",
-    "minute": "51'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 Star+ HD",
-        "channel": "Star+ HD"
-      },
-      {
-        "name": "Fuente 3 Disney+ Premium",
-        "channel": "Disney+ Premium"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Unipol Domus",
-    "category": "europa",
-    "votes": {
-      "team1": 2240,
-      "draw": 650,
-      "team2": 2100
-    }
-  },
-  {
-    "id": "espn-401882792",
-    "slug": "espanyol-vs-getafe",
-    "tournament": "LaLiga EA Sports",
-    "flag": "img/flags/es.svg",
-    "homeTeam": "Espanyol",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-    "awayTeam": "Getafe",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-    "utcKickoff": "2026-11-30T20:00Z",
-    "status": "LIVE",
-    "minute": "45'+1'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Movistar Plus+",
-        "channel": "Movistar Plus+"
-      },
-      {
-        "name": "Fuente 2 DAZN LaLiga",
-        "channel": "DAZN LaLiga"
-      },
-      {
-        "name": "Fuente 3 ESPN Deportes",
-        "channel": "ESPN Deportes"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "RCDE Stadium",
-    "category": "espana",
-    "votes": {
-      "team1": 2240,
-      "draw": 650,
-      "team2": 1950
-    }
-  },
   {
     "id": "espn-401930045",
     "slug": "real-oruro-vs-abb",
@@ -294,83 +214,83 @@ window.LIBREGOL_MATCHES = [
     }
   },
   {
-    "id": "espn-401931999",
-    "slug": "monterrey-vs-guadalajara",
-    "tournament": "Liga MX",
-    "flag": "img/flags/mx.svg",
-    "homeTeam": "Monterrey",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
-    "awayTeam": "Guadalajara",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-    "utcKickoff": "2026-12-02T20:00Z",
+    "id": "espn-401882698",
+    "slug": "real-sociedad-vs-real-madrid",
+    "tournament": "LaLiga EA Sports",
+    "flag": "img/flags/es.svg",
+    "homeTeam": "Real Sociedad",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "awayTeam": "Real Madrid",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "utcKickoff": "2026-12-02T18:00Z",
     "status": "UPCOMING",
     "minute": "",
     "homeScore": null,
     "awayScore": null,
     "channels": [
       {
-        "name": "Fuente 1 TUDN En Vivo",
-        "channel": "TUDN En Vivo"
+        "name": "Fuente 1 Movistar Plus+",
+        "channel": "Movistar Plus+"
       },
       {
-        "name": "Fuente 2 ViX Premium",
-        "channel": "ViX Premium"
+        "name": "Fuente 2 DAZN LaLiga",
+        "channel": "DAZN LaLiga"
       },
       {
-        "name": "Fuente 3 Canal 5 HD",
-        "channel": "Canal 5 HD"
+        "name": "Fuente 3 ESPN Deportes",
+        "channel": "ESPN Deportes"
       },
       {
         "name": "Fuente 4 Directo HD",
         "channel": "Directo HD"
       }
     ],
-    "venue": "Estadio BBVA",
-    "category": "mexico",
+    "venue": "Reale Arena",
+    "category": "espana",
     "votes": {
-      "team1": 2320,
-      "draw": 675,
+      "team1": 2640,
+      "draw": 775,
       "team2": 2325
     }
   },
   {
-    "id": "espn-401931984",
-    "slug": "toluca-vs-cruz-azul",
-    "tournament": "Liga MX",
-    "flag": "img/flags/mx.svg",
-    "homeTeam": "Toluca",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png",
-    "awayTeam": "Cruz Azul",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
-    "utcKickoff": "2026-12-02T20:00Z",
+    "id": "espn-401882700",
+    "slug": "barcelona-vs-atletico-madrid",
+    "tournament": "LaLiga EA Sports",
+    "flag": "img/flags/es.svg",
+    "homeTeam": "Barcelona",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "awayTeam": "Atlético Madrid",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "utcKickoff": "2026-12-02T20:30Z",
     "status": "UPCOMING",
     "minute": "",
     "homeScore": null,
     "awayScore": null,
     "channels": [
       {
-        "name": "Fuente 1 TUDN En Vivo",
-        "channel": "TUDN En Vivo"
+        "name": "Fuente 1 Movistar Plus+",
+        "channel": "Movistar Plus+"
       },
       {
-        "name": "Fuente 2 ViX Premium",
-        "channel": "ViX Premium"
+        "name": "Fuente 2 DAZN LaLiga",
+        "channel": "DAZN LaLiga"
       },
       {
-        "name": "Fuente 3 Canal 5 HD",
-        "channel": "Canal 5 HD"
+        "name": "Fuente 3 ESPN Deportes",
+        "channel": "ESPN Deportes"
       },
       {
         "name": "Fuente 4 Directo HD",
         "channel": "Directo HD"
       }
     ],
-    "venue": "Estadio Nemesio Díez Riega",
-    "category": "mexico",
+    "venue": "Spotify Camp Nou",
+    "category": "espana",
     "votes": {
-      "team1": 2080,
-      "draw": 600,
-      "team2": 2175
+      "team1": 2320,
+      "draw": 675,
+      "team2": 2625
     }
   },
   {
@@ -774,6 +694,46 @@ window.LIBREGOL_MATCHES = [
     }
   },
   {
+    "id": "espn-401931984",
+    "slug": "toluca-vs-cruz-azul",
+    "tournament": "Liga MX",
+    "flag": "img/flags/mx.svg",
+    "homeTeam": "Toluca",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png",
+    "awayTeam": "Cruz Azul",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+    "utcKickoff": "2026-12-03T02:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 TUDN En Vivo",
+        "channel": "TUDN En Vivo"
+      },
+      {
+        "name": "Fuente 2 ViX Premium",
+        "channel": "ViX Premium"
+      },
+      {
+        "name": "Fuente 3 Canal 5 HD",
+        "channel": "Canal 5 HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Nemesio Díez Riega",
+    "category": "mexico",
+    "votes": {
+      "team1": 2080,
+      "draw": 600,
+      "team2": 2175
+    }
+  },
+  {
     "id": "espn-401936535",
     "slug": "liverpool-vs-penarol",
     "tournament": "Primera División Uruguay",
@@ -811,6 +771,86 @@ window.LIBREGOL_MATCHES = [
       "team1": 2320,
       "draw": 675,
       "team2": 2025
+    }
+  },
+  {
+    "id": "espn-401874984",
+    "slug": "bologna-vs-as-roma",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "Bologna",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+    "awayTeam": "AS Roma",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+    "utcKickoff": "2026-12-04T19:45Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
+      },
+      {
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Renato Dall'Ara",
+    "category": "europa",
+    "votes": {
+      "team1": 2160,
+      "draw": 625,
+      "team2": 2025
+    }
+  },
+  {
+    "id": "espn-401936434",
+    "slug": "universitario-vs-sport-huancayo",
+    "tournament": "Liga 1 MAX",
+    "flag": "img/flags/pe.svg",
+    "homeTeam": "Universitario",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2685.png",
+    "awayTeam": "Sport Huancayo",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10318.png",
+    "utcKickoff": "2026-12-05T01:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Liga 1 MAX HD",
+        "channel": "Liga 1 MAX HD"
+      },
+      {
+        "name": "Fuente 2 Liga 1 Play",
+        "channel": "Liga 1 Play"
+      },
+      {
+        "name": "Fuente 3 Gol Perú HD",
+        "channel": "Gol Perú HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Monumental de Lima",
+    "category": "peru",
+    "votes": {
+      "team1": 2640,
+      "draw": 775,
+      "team2": 2550
     }
   },
   {
