@@ -1,194 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-03 17:55:02Z
+ * Last Updated: 2026-12-04 10:07:55Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401930031",
-    "slug": "san-antonio-bulo-bulo-vs-gv-san-jose",
-    "tournament": "División Profesional Bolivia",
-    "flag": "img/flags/bo.svg",
-    "homeTeam": "San Antonio Bulo Bulo",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22137.png",
-    "awayTeam": "GV San José",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22174.png",
-    "utcKickoff": "2026-12-03T19:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Tigo Sports Bolivia",
-        "channel": "Tigo Sports Bolivia"
-      },
-      {
-        "name": "Fuente 2 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio Félix Capriles",
-    "category": "bolivia",
-    "votes": {
-      "team1": 3280,
-      "draw": 975,
-      "team2": 2325
-    }
-  },
-  {
-    "id": "espn-401878749",
-    "slug": "tottenham-hotspur-vs-fulham",
-    "tournament": "Premier League",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Tottenham Hotspur",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-    "awayTeam": "Fulham",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-    "utcKickoff": "2026-12-03T20:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 DAZN 1",
-        "channel": "DAZN 1"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Tottenham Hotspur Stadium",
-    "category": "europa",
-    "votes": {
-      "team1": 2960,
-      "draw": 875,
-      "team2": 1950
-    }
-  },
-  {
-    "id": "espn-401936535",
-    "slug": "liverpool-vs-penarol",
-    "tournament": "Primera División Uruguay",
-    "flag": "img/flags/uy.svg",
-    "homeTeam": "Liverpool",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
-    "awayTeam": "Peñarol",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
-    "utcKickoff": "2026-12-03T23:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 VTV Plus",
-        "channel": "VTV Plus"
-      },
-      {
-        "name": "Fuente 2 Star+ HD",
-        "channel": "Star+ HD"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Parque Alfredo Víctor Viera",
-    "category": "uruguay",
-    "votes": {
-      "team1": 2320,
-      "draw": 675,
-      "team2": 2025
-    }
-  },
-  {
-    "id": "espn-401930042",
-    "slug": "aurora-vs-independiente-petrolero",
-    "tournament": "División Profesional Bolivia",
-    "flag": "img/flags/bo.svg",
-    "homeTeam": "Aurora",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6046.png",
-    "awayTeam": "Independiente Petrolero",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20889.png",
-    "utcKickoff": "2026-12-04T00:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Tigo Sports Bolivia",
-        "channel": "Tigo Sports Bolivia"
-      },
-      {
-        "name": "Fuente 2 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio Félix Capriles",
-    "category": "bolivia",
-    "votes": {
-      "team1": 2080,
-      "draw": 600,
-      "team2": 3225
-    }
-  },
-  {
-    "id": "espn-401931999",
-    "slug": "monterrey-vs-guadalajara",
-    "tournament": "Liga MX",
-    "flag": "img/flags/mx.svg",
-    "homeTeam": "Monterrey",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
-    "awayTeam": "Guadalajara",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-    "utcKickoff": "2026-12-04T03:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 TUDN En Vivo",
-        "channel": "TUDN En Vivo"
-      },
-      {
-        "name": "Fuente 2 ViX Premium",
-        "channel": "ViX Premium"
-      },
-      {
-        "name": "Fuente 3 Canal 5 HD",
-        "channel": "Canal 5 HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio BBVA",
-    "category": "mexico",
-    "votes": {
-      "team1": 2320,
-      "draw": 675,
-      "team2": 2325
-    }
-  },
   {
     "id": "espn-401874984",
     "slug": "bologna-vs-as-roma",
@@ -307,6 +123,350 @@ window.LIBREGOL_MATCHES = [
       "team1": 2640,
       "draw": 775,
       "team2": 2550
+    }
+  },
+  {
+    "id": "espn-401879213",
+    "slug": "chelsea-vs-liverpool",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Chelsea",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "awayTeam": "Liverpool",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "utcKickoff": "2026-12-05T12:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Stamford Bridge",
+    "category": "europa",
+    "votes": {
+      "team1": 2160,
+      "draw": 625,
+      "team2": 2175
+    }
+  },
+  {
+    "id": "espn-401879216",
+    "slug": "afc-bournemouth-vs-hull-city",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "AFC Bournemouth",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "awayTeam": "Hull City",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "utcKickoff": "2026-12-05T15:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Vitality Stadium",
+    "category": "europa",
+    "votes": {
+      "team1": 2800,
+      "draw": 825,
+      "team2": 2175
+    }
+  },
+  {
+    "id": "espn-401879215",
+    "slug": "aston-villa-vs-crystal-palace",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Aston Villa",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "awayTeam": "Crystal Palace",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "utcKickoff": "2026-12-05T15:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Villa Park",
+    "category": "europa",
+    "votes": {
+      "team1": 2480,
+      "draw": 725,
+      "team2": 2550
+    }
+  },
+  {
+    "id": "espn-401879211",
+    "slug": "leeds-united-vs-ipswich-town",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Leeds United",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "awayTeam": "Ipswich Town",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "utcKickoff": "2026-12-05T15:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Elland Road",
+    "category": "europa",
+    "votes": {
+      "team1": 2560,
+      "draw": 750,
+      "team2": 2400
+    }
+  },
+  {
+    "id": "espn-401879210",
+    "slug": "manchester-united-vs-coventry-city",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Manchester United",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "awayTeam": "Coventry City",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "utcKickoff": "2026-12-05T15:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Old Trafford",
+    "category": "europa",
+    "votes": {
+      "team1": 2960,
+      "draw": 875,
+      "team2": 2475
+    }
+  },
+  {
+    "id": "espn-401878747",
+    "slug": "nottingham-forest-vs-brighton-hove-albion",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Nottingham Forest",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "awayTeam": "Brighton & Hove Albion",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "utcKickoff": "2026-12-05T17:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "The City Ground",
+    "category": "europa",
+    "votes": {
+      "team1": 2960,
+      "draw": 875,
+      "team2": 3150
+    }
+  },
+  {
+    "id": "espn-401936946",
+    "slug": "real-oruro-vs-real-tomayapo",
+    "tournament": "División Profesional Bolivia",
+    "flag": "img/flags/bo.svg",
+    "homeTeam": "Real Oruro",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22523.png",
+    "awayTeam": "Real Tomayapo",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20890.png",
+    "utcKickoff": "2026-12-05T19:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Tigo Sports Bolivia",
+        "channel": "Tigo Sports Bolivia"
+      },
+      {
+        "name": "Fuente 2 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Jesús Bermúdez",
+    "category": "bolivia",
+    "votes": {
+      "team1": 2400,
+      "draw": 700,
+      "team2": 2475
+    }
+  },
+  {
+    "id": "espn-401936945",
+    "slug": "universitario-de-vinto-vs-oriente-petrolero",
+    "tournament": "División Profesional Bolivia",
+    "flag": "img/flags/bo.svg",
+    "homeTeam": "Universitario de Vinto",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21379.png",
+    "awayTeam": "Oriente Petrolero",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2682.png",
+    "utcKickoff": "2026-12-05T19:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Tigo Sports Bolivia",
+        "channel": "Tigo Sports Bolivia"
+      },
+      {
+        "name": "Fuente 2 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Félix Capriles",
+    "category": "bolivia",
+    "votes": {
+      "team1": 3360,
+      "draw": 1000,
+      "team2": 2775
+    }
+  },
+  {
+    "id": "espn-401879214",
+    "slug": "brentford-vs-manchester-city",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Brentford",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "awayTeam": "Manchester City",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "utcKickoff": "2026-12-05T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Gtech Community Stadium",
+    "category": "europa",
+    "votes": {
+      "team1": 2320,
+      "draw": 675,
+      "team2": 2625
     }
   },
   {
@@ -454,6 +614,42 @@ window.LIBREGOL_MATCHES = [
     }
   },
   {
+    "id": "espn-401937616",
+    "slug": "atletico-bucaramanga-vs-millonarios",
+    "tournament": "Liga BetPlay",
+    "flag": "img/flags/co.svg",
+    "homeTeam": "Atlético Bucaramanga",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
+    "awayTeam": "Millonarios",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5484.png",
+    "utcKickoff": "2026-12-06T00:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Win Sports+",
+        "channel": "Win Sports+"
+      },
+      {
+        "name": "Fuente 2 Win Sports Online",
+        "channel": "Win Sports Online"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Alfonso López",
+    "category": "colombia",
+    "votes": {
+      "team1": 3200,
+      "draw": 950,
+      "team2": 2325
+    }
+  },
+  {
     "id": "espn-401937615",
     "slug": "deportivo-cali-vs-america-de-cali",
     "tournament": "Liga BetPlay",
@@ -462,7 +658,7 @@ window.LIBREGOL_MATCHES = [
     "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2672.png",
     "awayTeam": "América de Cali",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8109.png",
-    "utcKickoff": "2026-12-05T21:45Z",
+    "utcKickoff": "2026-12-06T00:00Z",
     "status": "UPCOMING",
     "minute": "",
     "homeScore": null,
@@ -490,39 +686,83 @@ window.LIBREGOL_MATCHES = [
     }
   },
   {
-    "id": "espn-401937616",
-    "slug": "atletico-bucaramanga-vs-millonarios",
-    "tournament": "Liga BetPlay",
-    "flag": "img/flags/co.svg",
-    "homeTeam": "Atlético Bucaramanga",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
-    "awayTeam": "Millonarios",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5484.png",
-    "utcKickoff": "2026-12-06T00:15Z",
+    "id": "espn-401931985",
+    "slug": "cruz-azul-vs-toluca",
+    "tournament": "Liga MX",
+    "flag": "img/flags/mx.svg",
+    "homeTeam": "Cruz Azul",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+    "awayTeam": "Toluca",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png",
+    "utcKickoff": "2026-12-06T03:00Z",
     "status": "UPCOMING",
     "minute": "",
     "homeScore": null,
     "awayScore": null,
     "channels": [
       {
-        "name": "Fuente 1 Win Sports+",
-        "channel": "Win Sports+"
+        "name": "Fuente 1 TUDN En Vivo",
+        "channel": "TUDN En Vivo"
       },
       {
-        "name": "Fuente 2 Win Sports Online",
-        "channel": "Win Sports Online"
+        "name": "Fuente 2 ViX Premium",
+        "channel": "ViX Premium"
       },
       {
-        "name": "Fuente 3 Directo HD",
+        "name": "Fuente 3 Canal 5 HD",
+        "channel": "Canal 5 HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
         "channel": "Directo HD"
       }
     ],
-    "venue": "Estadio Alfonso López",
-    "category": "colombia",
+    "venue": "Estadio Banorte",
+    "category": "mexico",
     "votes": {
-      "team1": 3200,
-      "draw": 950,
-      "team2": 2325
+      "team1": 2320,
+      "draw": 675,
+      "team2": 1950
+    }
+  },
+  {
+    "id": "espn-401936534",
+    "slug": "penarol-vs-liverpool",
+    "tournament": "Primera División Uruguay",
+    "flag": "img/flags/uy.svg",
+    "homeTeam": "Peñarol",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
+    "awayTeam": "Liverpool",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
+    "utcKickoff": "2026-12-06T22:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 VTV Plus",
+        "channel": "VTV Plus"
+      },
+      {
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Campeón del Siglo",
+    "category": "uruguay",
+    "votes": {
+      "team1": 2160,
+      "draw": 625,
+      "team2": 2175
     }
   },
   {
