@@ -1,130 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-04 20:27:20Z
+ * Last Updated: 2026-12-05 06:33:47Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401874984",
-    "slug": "bologna-vs-as-roma",
-    "tournament": "Serie A",
-    "flag": "img/flags/it.svg",
-    "homeTeam": "Bologna",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-    "awayTeam": "AS Roma",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-    "utcKickoff": "2026-12-04T19:45Z",
-    "status": "LIVE",
-    "minute": "42'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 Star+ HD",
-        "channel": "Star+ HD"
-      },
-      {
-        "name": "Fuente 3 Disney+ Premium",
-        "channel": "Disney+ Premium"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Renato Dall'Ara",
-    "category": "europa",
-    "votes": {
-      "team1": 2160,
-      "draw": 625,
-      "team2": 2025
-    }
-  },
-  {
-    "id": "espn-401882786",
-    "slug": "alaves-vs-espanyol",
-    "tournament": "LaLiga EA Sports",
-    "flag": "img/flags/es.svg",
-    "homeTeam": "Alavés",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-    "awayTeam": "Espanyol",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-    "utcKickoff": "2026-12-04T20:00Z",
-    "status": "LIVE",
-    "minute": "27'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Movistar Plus+",
-        "channel": "Movistar Plus+"
-      },
-      {
-        "name": "Fuente 2 DAZN LaLiga",
-        "channel": "DAZN LaLiga"
-      },
-      {
-        "name": "Fuente 3 ESPN Deportes",
-        "channel": "ESPN Deportes"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Mendizorrotza",
-    "category": "espana",
-    "votes": {
-      "team1": 2080,
-      "draw": 600,
-      "team2": 2100
-    }
-  },
-  {
-    "id": "espn-401936434",
-    "slug": "universitario-vs-sport-huancayo",
-    "tournament": "Liga 1 MAX",
-    "flag": "img/flags/pe.svg",
-    "homeTeam": "Universitario",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2685.png",
-    "awayTeam": "Sport Huancayo",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10318.png",
-    "utcKickoff": "2026-12-05T01:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Liga 1 MAX HD",
-        "channel": "Liga 1 MAX HD"
-      },
-      {
-        "name": "Fuente 2 Liga 1 Play",
-        "channel": "Liga 1 Play"
-      },
-      {
-        "name": "Fuente 3 Gol Perú HD",
-        "channel": "Gol Perú HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio Monumental de Lima",
-    "category": "peru",
-    "votes": {
-      "team1": 2640,
-      "draw": 775,
-      "team2": 2550
-    }
-  },
   {
     "id": "espn-401879213",
     "slug": "chelsea-vs-liverpool",
@@ -163,6 +43,86 @@ window.LIBREGOL_MATCHES = [
       "team1": 2160,
       "draw": 625,
       "team2": 2175
+    }
+  },
+  {
+    "id": "espn-401882780",
+    "slug": "racing-santander-vs-deportivo",
+    "tournament": "LaLiga EA Sports",
+    "flag": "img/flags/es.svg",
+    "homeTeam": "Racing Santander",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "awayTeam": "Deportivo",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "utcKickoff": "2026-12-05T13:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Movistar Plus+",
+        "channel": "Movistar Plus+"
+      },
+      {
+        "name": "Fuente 2 DAZN LaLiga",
+        "channel": "DAZN LaLiga"
+      },
+      {
+        "name": "Fuente 3 ESPN Deportes",
+        "channel": "ESPN Deportes"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "El Sardineros",
+    "category": "espana",
+    "votes": {
+      "team1": 2880,
+      "draw": 850,
+      "team2": 2175
+    }
+  },
+  {
+    "id": "espn-401874975",
+    "slug": "monza-vs-como",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "Monza",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+    "awayTeam": "Como",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+    "utcKickoff": "2026-12-05T14:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
+      },
+      {
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "U-Power Stadium",
+    "category": "europa",
+    "votes": {
+      "team1": 2000,
+      "draw": 575,
+      "team2": 1800
     }
   },
   {
@@ -326,6 +286,126 @@ window.LIBREGOL_MATCHES = [
     }
   },
   {
+    "id": "espn-401882779",
+    "slug": "rayo-vallecano-vs-levante",
+    "tournament": "LaLiga EA Sports",
+    "flag": "img/flags/es.svg",
+    "homeTeam": "Rayo Vallecano",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "awayTeam": "Levante",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "utcKickoff": "2026-12-05T15:15Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Movistar Plus+",
+        "channel": "Movistar Plus+"
+      },
+      {
+        "name": "Fuente 2 DAZN LaLiga",
+        "channel": "DAZN LaLiga"
+      },
+      {
+        "name": "Fuente 3 ESPN Deportes",
+        "channel": "ESPN Deportes"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio de Vallecas",
+    "category": "espana",
+    "votes": {
+      "team1": 2720,
+      "draw": 800,
+      "team2": 2025
+    }
+  },
+  {
+    "id": "espn-401875023",
+    "slug": "frosinone-vs-internazionale",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "Frosinone",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+    "awayTeam": "Internazionale",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+    "utcKickoff": "2026-12-05T17:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
+      },
+      {
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Stadio Benito Stirpe",
+    "category": "europa",
+    "votes": {
+      "team1": 2320,
+      "draw": 675,
+      "team2": 2550
+    }
+  },
+  {
+    "id": "espn-401882777",
+    "slug": "villarreal-vs-real-sociedad",
+    "tournament": "LaLiga EA Sports",
+    "flag": "img/flags/es.svg",
+    "homeTeam": "Villarreal",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "awayTeam": "Real Sociedad",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "utcKickoff": "2026-12-05T17:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Movistar Plus+",
+        "channel": "Movistar Plus+"
+      },
+      {
+        "name": "Fuente 2 DAZN LaLiga",
+        "channel": "DAZN LaLiga"
+      },
+      {
+        "name": "Fuente 3 ESPN Deportes",
+        "channel": "ESPN Deportes"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio de la Cerámica",
+    "category": "espana",
+    "votes": {
+      "team1": 2400,
+      "draw": 700,
+      "team2": 2475
+    }
+  },
+  {
     "id": "espn-401878747",
     "slug": "nottingham-forest-vs-brighton-hove-albion",
     "tournament": "Premier League",
@@ -427,6 +507,86 @@ window.LIBREGOL_MATCHES = [
       "team1": 3360,
       "draw": 1000,
       "team2": 2775
+    }
+  },
+  {
+    "id": "espn-401874788",
+    "slug": "napoli-vs-lecce",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "Napoli",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+    "awayTeam": "Lecce",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+    "utcKickoff": "2026-12-05T19:45Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
+      },
+      {
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Stadio Diego Armando Maradona",
+    "category": "europa",
+    "votes": {
+      "team1": 2080,
+      "draw": 600,
+      "team2": 1875
+    }
+  },
+  {
+    "id": "espn-401882783",
+    "slug": "barcelona-vs-celta-vigo",
+    "tournament": "LaLiga EA Sports",
+    "flag": "img/flags/es.svg",
+    "homeTeam": "Barcelona",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "awayTeam": "Celta Vigo",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+    "utcKickoff": "2026-12-05T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Movistar Plus+",
+        "channel": "Movistar Plus+"
+      },
+      {
+        "name": "Fuente 2 DAZN LaLiga",
+        "channel": "DAZN LaLiga"
+      },
+      {
+        "name": "Fuente 3 ESPN Deportes",
+        "channel": "ESPN Deportes"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Spotify Camp Nou",
+    "category": "espana",
+    "votes": {
+      "team1": 2320,
+      "draw": 675,
+      "team2": 2250
     }
   },
   {
@@ -1203,6 +1363,46 @@ window.LIBREGOL_MATCHES = [
       "team1": 2080,
       "draw": 600,
       "team2": 2325
+    }
+  },
+  {
+    "id": "espn-401936454",
+    "slug": "universitario-vs-alianza-lima",
+    "tournament": "Liga 1 MAX",
+    "flag": "img/flags/pe.svg",
+    "homeTeam": "Universitario",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2685.png",
+    "awayTeam": "Alianza Lima",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2680.png",
+    "utcKickoff": "2026-12-08T23:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Liga 1 MAX HD",
+        "channel": "Liga 1 MAX HD"
+      },
+      {
+        "name": "Fuente 2 Liga 1 Play",
+        "channel": "Liga 1 Play"
+      },
+      {
+        "name": "Fuente 3 Gol Perú HD",
+        "channel": "Gol Perú HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Monumental de Lima",
+    "category": "peru",
+    "votes": {
+      "team1": 2640,
+      "draw": 775,
+      "team2": 2400
     }
   },
   {
