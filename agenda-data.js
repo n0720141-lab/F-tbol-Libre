@@ -1,86 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-06 01:31:14Z
+ * Last Updated: 2026-12-06 12:57:20Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401937616",
-    "slug": "atletico-bucaramanga-vs-millonarios",
-    "tournament": "Liga BetPlay",
-    "flag": "img/flags/co.svg",
-    "homeTeam": "Atlético Bucaramanga",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
-    "awayTeam": "Millonarios",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5484.png",
-    "utcKickoff": "2026-12-06T00:00Z",
-    "status": "LIVE",
-    "minute": "68'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Win Sports+",
-        "channel": "Win Sports+"
-      },
-      {
-        "name": "Fuente 2 Win Sports Online",
-        "channel": "Win Sports Online"
-      },
-      {
-        "name": "Fuente 3 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio Alfonso López",
-    "category": "colombia",
-    "votes": {
-      "team1": 3200,
-      "draw": 950,
-      "team2": 2325
-    }
-  },
-  {
-    "id": "espn-401931985",
-    "slug": "cruz-azul-vs-toluca",
-    "tournament": "Liga MX",
-    "flag": "img/flags/mx.svg",
-    "homeTeam": "Cruz Azul",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
-    "awayTeam": "Toluca",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png",
-    "utcKickoff": "2026-12-06T03:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 TUDN En Vivo",
-        "channel": "TUDN En Vivo"
-      },
-      {
-        "name": "Fuente 2 ViX Premium",
-        "channel": "ViX Premium"
-      },
-      {
-        "name": "Fuente 3 Canal 5 HD",
-        "channel": "Canal 5 HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio Banorte",
-    "category": "mexico",
-    "votes": {
-      "team1": 2320,
-      "draw": 675,
-      "team2": 1950
-    }
-  },
   {
     "id": "espn-401875017",
     "slug": "genoa-vs-torino",
@@ -91,8 +15,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Torino",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
     "utcKickoff": "2026-12-06T11:30Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "68'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
