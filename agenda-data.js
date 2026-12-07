@@ -1,348 +1,224 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-06 22:40:16Z
+ * Last Updated: 2026-12-07 06:49:47Z
  */
 
 window.LIBREGOL_MATCHES = [
   {
-    "id": "espn-401850708",
-    "slug": "cobresal-vs-colo-colo",
-    "tournament": "Primera División Chile",
-    "flag": "img/flags/cl.svg",
-    "homeTeam": "Cobresal",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4133.png",
-    "awayTeam": "Colo Colo",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2688.png",
-    "utcKickoff": "2026-12-06T21:00Z",
-    "status": "LIVE",
-    "minute": "79'",
+    "id": "espn-401875011",
+    "slug": "venezia-vs-sassuolo",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "Venezia",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+    "awayTeam": "Sassuolo",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+    "utcKickoff": "2026-12-07T17:30Z",
+    "status": "UPCOMING",
+    "minute": "",
     "homeScore": null,
     "awayScore": null,
     "channels": [
       {
-        "name": "Fuente 1 TNT Sports Chile",
-        "channel": "TNT Sports Chile"
-      },
-      {
-        "name": "Fuente 2 Estadio TNT",
-        "channel": "Estadio TNT"
-      },
-      {
-        "name": "Fuente 3 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio El Cobre",
-    "category": "chile",
-    "votes": {
-      "team1": 2240,
-      "draw": 650,
-      "team2": 2175
-    }
-  },
-  {
-    "id": "espn-401850712",
-    "slug": "o-higgins-vs-coquimbo-unido",
-    "tournament": "Primera División Chile",
-    "flag": "img/flags/cl.svg",
-    "homeTeam": "O'Higgins",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6072.png",
-    "awayTeam": "Coquimbo Unido",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8186.png",
-    "utcKickoff": "2026-12-06T21:00Z",
-    "status": "LIVE",
-    "minute": "81'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 TNT Sports Chile",
-        "channel": "TNT Sports Chile"
-      },
-      {
-        "name": "Fuente 2 Estadio TNT",
-        "channel": "Estadio TNT"
-      },
-      {
-        "name": "Fuente 3 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio El Teniente",
-    "category": "chile",
-    "votes": {
-      "team1": 2320,
-      "draw": 675,
-      "team2": 2550
-    }
-  },
-  {
-    "id": "espn-401850714",
-    "slug": "universidad-de-chile-vs-union-la-calera",
-    "tournament": "Primera División Chile",
-    "flag": "img/flags/cl.svg",
-    "homeTeam": "Universidad de Chile",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4139.png",
-    "awayTeam": "Unión La Calera",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10144.png",
-    "utcKickoff": "2026-12-06T21:00Z",
-    "status": "LIVE",
-    "minute": "75'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 TNT Sports Chile",
-        "channel": "TNT Sports Chile"
-      },
-      {
-        "name": "Fuente 2 Estadio TNT",
-        "channel": "Estadio TNT"
-      },
-      {
-        "name": "Fuente 3 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio Fiscal",
-    "category": "chile",
-    "votes": {
-      "team1": 3200,
-      "draw": 950,
-      "team2": 2625
-    }
-  },
-  {
-    "id": "espn-401937453",
-    "slug": "river-plate-vs-independiente",
-    "tournament": "Liga Profesional",
-    "flag": "img/flags/ar.svg",
-    "homeTeam": "River Plate",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
-    "awayTeam": "Independiente",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png",
-    "utcKickoff": "2026-12-06T22:00Z",
-    "status": "LIVE",
-    "minute": "38'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN Premium HD",
-        "channel": "ESPN Premium HD"
-      },
-      {
-        "name": "Fuente 2 TNT Sports HD",
-        "channel": "TNT Sports HD"
-      },
-      {
-        "name": "Fuente 3 TyC Sports",
-        "channel": "TyC Sports"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio Más Monumental",
-    "category": "argentina",
-    "votes": {
-      "team1": 2480,
-      "draw": 725,
-      "team2": 2475
-    }
-  },
-  {
-    "id": "espn-401936534",
-    "slug": "penarol-vs-liverpool",
-    "tournament": "Primera División Uruguay",
-    "flag": "img/flags/uy.svg",
-    "homeTeam": "Peñarol",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
-    "awayTeam": "Liverpool",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
-    "utcKickoff": "2026-12-06T22:00Z",
-    "status": "LIVE",
-    "minute": "40'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 VTV Plus",
-        "channel": "VTV Plus"
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
       },
       {
         "name": "Fuente 2 Star+ HD",
         "channel": "Star+ HD"
       },
       {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
       },
       {
         "name": "Fuente 4 Directo HD",
         "channel": "Directo HD"
       }
     ],
-    "venue": "Estadio Campeón del Siglo",
-    "category": "uruguay",
+    "venue": "Stadio Pier Luigi Penzo",
+    "category": "europa",
     "votes": {
       "team1": 2160,
       "draw": 625,
-      "team2": 2175
+      "team2": 2100
     }
   },
   {
-    "id": "espn-401937613",
-    "slug": "independiente-medellin-vs-atletico-nacional",
-    "tournament": "Liga BetPlay",
-    "flag": "img/flags/co.svg",
-    "homeTeam": "Independiente Medellín",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png",
-    "awayTeam": "Atlético Nacional",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5264.png",
-    "utcKickoff": "2026-12-06T23:30Z",
+    "id": "espn-401875107",
+    "slug": "fiorentina-vs-cagliari",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "Fiorentina",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+    "awayTeam": "Cagliari",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+    "utcKickoff": "2026-12-07T19:45Z",
     "status": "UPCOMING",
     "minute": "",
     "homeScore": null,
     "awayScore": null,
     "channels": [
       {
-        "name": "Fuente 1 Win Sports+",
-        "channel": "Win Sports+"
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
       },
       {
-        "name": "Fuente 2 Win Sports Online",
-        "channel": "Win Sports Online"
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
       },
       {
-        "name": "Fuente 3 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Atanasio Girardot",
-    "category": "colombia",
-    "votes": {
-      "team1": 3360,
-      "draw": 1000,
-      "team2": 2775
-    }
-  },
-  {
-    "id": "espn-401937614",
-    "slug": "once-caldas-vs-independiente-santa-fe",
-    "tournament": "Liga BetPlay",
-    "flag": "img/flags/co.svg",
-    "homeTeam": "Once Caldas",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2919.png",
-    "awayTeam": "Independiente Santa Fe",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
-    "utcKickoff": "2026-12-06T23:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Win Sports+",
-        "channel": "Win Sports+"
-      },
-      {
-        "name": "Fuente 2 Win Sports Online",
-        "channel": "Win Sports Online"
-      },
-      {
-        "name": "Fuente 3 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Palogrande",
-    "category": "colombia",
-    "votes": {
-      "team1": 2480,
-      "draw": 725,
-      "team2": 3150
-    }
-  },
-  {
-    "id": "espn-401937487",
-    "slug": "rosario-central-vs-boca-juniors",
-    "tournament": "Liga Profesional",
-    "flag": "img/flags/ar.svg",
-    "homeTeam": "Rosario Central",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-    "awayTeam": "Boca Juniors",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-    "utcKickoff": "2026-12-07T01:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN Premium HD",
-        "channel": "ESPN Premium HD"
-      },
-      {
-        "name": "Fuente 2 TNT Sports HD",
-        "channel": "TNT Sports HD"
-      },
-      {
-        "name": "Fuente 3 TyC Sports",
-        "channel": "TyC Sports"
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
       },
       {
         "name": "Fuente 4 Directo HD",
         "channel": "Directo HD"
       }
     ],
-    "venue": "Gigante de Arroyito",
-    "category": "argentina",
+    "venue": "Stadio Artemio Franchi",
+    "category": "europa",
+    "votes": {
+      "team1": 2400,
+      "draw": 700,
+      "team2": 2100
+    }
+  },
+  {
+    "id": "espn-401882778",
+    "slug": "sevilla-vs-malaga",
+    "tournament": "LaLiga EA Sports",
+    "flag": "img/flags/es.svg",
+    "homeTeam": "Sevilla",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "awayTeam": "Málaga",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+    "utcKickoff": "2026-12-07T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Movistar Plus+",
+        "channel": "Movistar Plus+"
+      },
+      {
+        "name": "Fuente 2 DAZN LaLiga",
+        "channel": "DAZN LaLiga"
+      },
+      {
+        "name": "Fuente 3 ESPN Deportes",
+        "channel": "ESPN Deportes"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Ramón Sánchez Pizjuán Stadium",
+    "category": "espana",
+    "votes": {
+      "team1": 2160,
+      "draw": 625,
+      "team2": 1950
+    }
+  },
+  {
+    "id": "espn-401936941",
+    "slug": "blooming-vs-real-potosi",
+    "tournament": "División Profesional Bolivia",
+    "flag": "img/flags/bo.svg",
+    "homeTeam": "Blooming",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6047.png",
+    "awayTeam": "Real Potosí",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6051.png",
+    "utcKickoff": "2026-12-07T23:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Tigo Sports Bolivia",
+        "channel": "Tigo Sports Bolivia"
+      },
+      {
+        "name": "Fuente 2 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Ramón Tahuichi",
+    "category": "bolivia",
+    "votes": {
+      "team1": 2240,
+      "draw": 650,
+      "team2": 2325
+    }
+  },
+  {
+    "id": "espn-401936957",
+    "slug": "independiente-petrolero-vs-the-strongest",
+    "tournament": "División Profesional Bolivia",
+    "flag": "img/flags/bo.svg",
+    "homeTeam": "Independiente Petrolero",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20889.png",
+    "awayTeam": "The Strongest",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2687.png",
+    "utcKickoff": "2026-12-07T23:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Tigo Sports Bolivia",
+        "channel": "Tigo Sports Bolivia"
+      },
+      {
+        "name": "Fuente 2 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Olímpico Patria",
+    "category": "bolivia",
+    "votes": {
+      "team1": 3440,
+      "draw": 1025,
+      "team2": 2475
+    }
+  },
+  {
+    "id": "espn-401936942",
+    "slug": "nacional-potosi-vs-san-antonio-bulo-bulo",
+    "tournament": "División Profesional Bolivia",
+    "flag": "img/flags/bo.svg",
+    "homeTeam": "Nacional Potosí",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10311.png",
+    "awayTeam": "San Antonio Bulo Bulo",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22137.png",
+    "utcKickoff": "2026-12-07T23:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Tigo Sports Bolivia",
+        "channel": "Tigo Sports Bolivia"
+      },
+      {
+        "name": "Fuente 2 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Víctor Agustín Ugarte",
+    "category": "bolivia",
     "votes": {
       "team1": 2800,
       "draw": 825,
-      "team2": 2400
-    }
-  },
-  {
-    "id": "espn-401931987",
-    "slug": "guadalajara-vs-monterrey",
-    "tournament": "Liga MX",
-    "flag": "img/flags/mx.svg",
-    "homeTeam": "Guadalajara",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-    "awayTeam": "Monterrey",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
-    "utcKickoff": "2026-12-07T02:07Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 TUDN En Vivo",
-        "channel": "TUDN En Vivo"
-      },
-      {
-        "name": "Fuente 2 ViX Premium",
-        "channel": "ViX Premium"
-      },
-      {
-        "name": "Fuente 3 Canal 5 HD",
-        "channel": "Canal 5 HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio Akron",
-    "category": "mexico",
-    "votes": {
-      "team1": 2480,
-      "draw": 725,
-      "team2": 2175
+      "team2": 3075
     }
   },
   {
@@ -743,6 +619,78 @@ window.LIBREGOL_MATCHES = [
       "team1": 2640,
       "draw": 775,
       "team2": 2400
+    }
+  },
+  {
+    "id": "espn-401937811",
+    "slug": "america-de-cali-vs-atletico-bucaramanga",
+    "tournament": "Liga BetPlay",
+    "flag": "img/flags/co.svg",
+    "homeTeam": "América de Cali",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8109.png",
+    "awayTeam": "Atlético Bucaramanga",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
+    "utcKickoff": "2026-12-09T01:15Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Win Sports+",
+        "channel": "Win Sports+"
+      },
+      {
+        "name": "Fuente 2 Win Sports Online",
+        "channel": "Win Sports Online"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Pascual Guerrero",
+    "category": "colombia",
+    "votes": {
+      "team1": 2800,
+      "draw": 825,
+      "team2": 3000
+    }
+  },
+  {
+    "id": "espn-401937812",
+    "slug": "millonarios-vs-deportivo-cali",
+    "tournament": "Liga BetPlay",
+    "flag": "img/flags/co.svg",
+    "homeTeam": "Millonarios",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5484.png",
+    "awayTeam": "Deportivo Cali",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2672.png",
+    "utcKickoff": "2026-12-09T01:15Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Win Sports+",
+        "channel": "Win Sports+"
+      },
+      {
+        "name": "Fuente 2 Win Sports Online",
+        "channel": "Win Sports Online"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Nemesio Camacho El Campín",
+    "category": "colombia",
+    "votes": {
+      "team1": 2480,
+      "draw": 725,
+      "team2": 2550
     }
   },
   {
