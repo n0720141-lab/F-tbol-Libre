@@ -1,50 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-07 06:49:47Z
+ * Last Updated: 2026-12-07 21:29:49Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401875011",
-    "slug": "venezia-vs-sassuolo",
-    "tournament": "Serie A",
-    "flag": "img/flags/it.svg",
-    "homeTeam": "Venezia",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-    "awayTeam": "Sassuolo",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-    "utcKickoff": "2026-12-07T17:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 Star+ HD",
-        "channel": "Star+ HD"
-      },
-      {
-        "name": "Fuente 3 Disney+ Premium",
-        "channel": "Disney+ Premium"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Stadio Pier Luigi Penzo",
-    "category": "europa",
-    "votes": {
-      "team1": 2160,
-      "draw": 625,
-      "team2": 2100
-    }
-  },
   {
     "id": "espn-401875107",
     "slug": "fiorentina-vs-cagliari",
@@ -55,8 +15,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Cagliari",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
     "utcKickoff": "2026-12-07T19:45Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "80'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -95,8 +55,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Málaga",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
     "utcKickoff": "2026-12-07T20:00Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "69'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -1411,6 +1371,46 @@ window.LIBREGOL_MATCHES = [
       "team1": 2640,
       "draw": 775,
       "team2": 2175
+    }
+  },
+  {
+    "id": "espn-401938871",
+    "slug": "cruz-azul-vs-guadalajara",
+    "tournament": "Liga MX",
+    "flag": "img/flags/mx.svg",
+    "homeTeam": "Cruz Azul",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+    "awayTeam": "Guadalajara",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+    "utcKickoff": "2026-12-11T02:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 TUDN En Vivo",
+        "channel": "TUDN En Vivo"
+      },
+      {
+        "name": "Fuente 2 ViX Premium",
+        "channel": "ViX Premium"
+      },
+      {
+        "name": "Fuente 3 Canal 5 HD",
+        "channel": "Canal 5 HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Banorte",
+    "category": "mexico",
+    "votes": {
+      "team1": 2320,
+      "draw": 675,
+      "team2": 2325
     }
   },
   {
