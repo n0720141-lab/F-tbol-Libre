@@ -1,186 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-07 21:29:49Z
+ * Last Updated: 2026-12-08 10:10:27Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401875107",
-    "slug": "fiorentina-vs-cagliari",
-    "tournament": "Serie A",
-    "flag": "img/flags/it.svg",
-    "homeTeam": "Fiorentina",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-    "awayTeam": "Cagliari",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-    "utcKickoff": "2026-12-07T19:45Z",
-    "status": "LIVE",
-    "minute": "80'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 Star+ HD",
-        "channel": "Star+ HD"
-      },
-      {
-        "name": "Fuente 3 Disney+ Premium",
-        "channel": "Disney+ Premium"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Stadio Artemio Franchi",
-    "category": "europa",
-    "votes": {
-      "team1": 2400,
-      "draw": 700,
-      "team2": 2100
-    }
-  },
-  {
-    "id": "espn-401882778",
-    "slug": "sevilla-vs-malaga",
-    "tournament": "LaLiga EA Sports",
-    "flag": "img/flags/es.svg",
-    "homeTeam": "Sevilla",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-    "awayTeam": "Málaga",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-    "utcKickoff": "2026-12-07T20:00Z",
-    "status": "LIVE",
-    "minute": "69'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Movistar Plus+",
-        "channel": "Movistar Plus+"
-      },
-      {
-        "name": "Fuente 2 DAZN LaLiga",
-        "channel": "DAZN LaLiga"
-      },
-      {
-        "name": "Fuente 3 ESPN Deportes",
-        "channel": "ESPN Deportes"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Ramón Sánchez Pizjuán Stadium",
-    "category": "espana",
-    "votes": {
-      "team1": 2160,
-      "draw": 625,
-      "team2": 1950
-    }
-  },
-  {
-    "id": "espn-401936941",
-    "slug": "blooming-vs-real-potosi",
-    "tournament": "División Profesional Bolivia",
-    "flag": "img/flags/bo.svg",
-    "homeTeam": "Blooming",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6047.png",
-    "awayTeam": "Real Potosí",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6051.png",
-    "utcKickoff": "2026-12-07T23:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Tigo Sports Bolivia",
-        "channel": "Tigo Sports Bolivia"
-      },
-      {
-        "name": "Fuente 2 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio Ramón Tahuichi",
-    "category": "bolivia",
-    "votes": {
-      "team1": 2240,
-      "draw": 650,
-      "team2": 2325
-    }
-  },
-  {
-    "id": "espn-401936957",
-    "slug": "independiente-petrolero-vs-the-strongest",
-    "tournament": "División Profesional Bolivia",
-    "flag": "img/flags/bo.svg",
-    "homeTeam": "Independiente Petrolero",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20889.png",
-    "awayTeam": "The Strongest",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2687.png",
-    "utcKickoff": "2026-12-07T23:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Tigo Sports Bolivia",
-        "channel": "Tigo Sports Bolivia"
-      },
-      {
-        "name": "Fuente 2 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio Olímpico Patria",
-    "category": "bolivia",
-    "votes": {
-      "team1": 3440,
-      "draw": 1025,
-      "team2": 2475
-    }
-  },
-  {
-    "id": "espn-401936942",
-    "slug": "nacional-potosi-vs-san-antonio-bulo-bulo",
-    "tournament": "División Profesional Bolivia",
-    "flag": "img/flags/bo.svg",
-    "homeTeam": "Nacional Potosí",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10311.png",
-    "awayTeam": "San Antonio Bulo Bulo",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22137.png",
-    "utcKickoff": "2026-12-07T23:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Tigo Sports Bolivia",
-        "channel": "Tigo Sports Bolivia"
-      },
-      {
-        "name": "Fuente 2 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Estadio Víctor Agustín Ugarte",
-    "category": "bolivia",
-    "votes": {
-      "team1": 2800,
-      "draw": 825,
-      "team2": 3075
-    }
-  },
   {
     "id": "espn-401915290",
     "slug": "viking-fk-vs-feyenoord-rotterdam",
@@ -651,6 +475,46 @@ window.LIBREGOL_MATCHES = [
       "team1": 2480,
       "draw": 725,
       "team2": 2550
+    }
+  },
+  {
+    "id": "espn-401882849",
+    "slug": "rayo-vallecano-vs-athletic-club",
+    "tournament": "LaLiga EA Sports",
+    "flag": "img/flags/es.svg",
+    "homeTeam": "Rayo Vallecano",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "awayTeam": "Athletic Club",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "utcKickoff": "2026-12-09T19:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Movistar Plus+",
+        "channel": "Movistar Plus+"
+      },
+      {
+        "name": "Fuente 2 DAZN LaLiga",
+        "channel": "DAZN LaLiga"
+      },
+      {
+        "name": "Fuente 3 ESPN Deportes",
+        "channel": "ESPN Deportes"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio de Vallecas",
+    "category": "espana",
+    "votes": {
+      "team1": 2720,
+      "draw": 800,
+      "team2": 2475
     }
   },
   {
@@ -1411,6 +1275,142 @@ window.LIBREGOL_MATCHES = [
       "team1": 2320,
       "draw": 675,
       "team2": 2325
+    }
+  },
+  {
+    "id": "espn-401874775",
+    "slug": "udinese-vs-frosinone",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "Udinese",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+    "awayTeam": "Frosinone",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+    "utcKickoff": "2026-12-11T19:45Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
+      },
+      {
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Stadio Friuli",
+    "category": "europa",
+    "votes": {
+      "team1": 2160,
+      "draw": 625,
+      "team2": 2175
+    }
+  },
+  {
+    "id": "espn-401938064",
+    "slug": "aurora-vs-blooming",
+    "tournament": "División Profesional Bolivia",
+    "flag": "img/flags/bo.svg",
+    "homeTeam": "Aurora",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6046.png",
+    "awayTeam": "Blooming",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6047.png",
+    "utcKickoff": "2026-12-11T22:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Tigo Sports Bolivia",
+        "channel": "Tigo Sports Bolivia"
+      },
+      {
+        "name": "Fuente 2 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Félix Capriles",
+    "category": "bolivia",
+    "votes": {
+      "team1": 2080,
+      "draw": 600,
+      "team2": 2100
+    }
+  },
+  {
+    "id": "espn-401938065",
+    "slug": "the-strongest-vs-guabira",
+    "tournament": "División Profesional Bolivia",
+    "flag": "img/flags/bo.svg",
+    "homeTeam": "The Strongest",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2687.png",
+    "awayTeam": "Guabirá",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9497.png",
+    "utcKickoff": "2026-12-11T22:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Tigo Sports Bolivia",
+        "channel": "Tigo Sports Bolivia"
+      },
+      {
+        "name": "Fuente 2 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Hernando Siles",
+    "category": "bolivia",
+    "votes": {
+      "team1": 2640,
+      "draw": 775,
+      "team2": 2025
+    }
+  },
+  {
+    "id": "espn-401938063",
+    "slug": "oriente-petrolero-vs-real-oruro",
+    "tournament": "División Profesional Bolivia",
+    "flag": "img/flags/bo.svg",
+    "homeTeam": "Oriente Petrolero",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2682.png",
+    "awayTeam": "Real Oruro",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22523.png",
+    "utcKickoff": "2026-12-12T00:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Tigo Sports Bolivia",
+        "channel": "Tigo Sports Bolivia"
+      },
+      {
+        "name": "Fuente 2 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Ramón Tahuichi",
+    "category": "bolivia",
+    "votes": {
+      "team1": 2960,
+      "draw": 875,
+      "team2": 2250
     }
   },
   {
