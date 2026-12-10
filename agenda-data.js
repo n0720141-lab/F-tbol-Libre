@@ -1,7 +1,7 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-10 02:34:47Z
+ * Last Updated: 2026-12-10 19:19:32Z
  */
 
 window.LIBREGOL_MATCHES = [
@@ -15,8 +15,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "TSG Hoffenheim",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
     "utcKickoff": "2026-12-10T17:45Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "78'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -55,8 +55,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "NEC Nijmegen",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
     "utcKickoff": "2026-12-10T17:45Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "76'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -95,8 +95,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "SK Sturm Graz",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
     "utcKickoff": "2026-12-10T17:45Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "77'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -135,8 +135,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Juventus",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
     "utcKickoff": "2026-12-10T17:45Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "75'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -175,8 +175,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Crystal Palace",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
     "utcKickoff": "2026-12-10T17:45Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "72'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -215,8 +215,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Celta Vigo",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
     "utcKickoff": "2026-12-10T17:45Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "76'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -255,8 +255,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Olympiacos",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
     "utcKickoff": "2026-12-10T17:45Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "78'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -295,8 +295,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Celtic",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
     "utcKickoff": "2026-12-10T17:45Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "76'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -335,8 +335,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Dinamo Zagreb",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
     "utcKickoff": "2026-12-10T17:45Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "76'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -806,6 +806,46 @@ window.LIBREGOL_MATCHES = [
     }
   },
   {
+    "id": "espn-401882773",
+    "slug": "elche-vs-sevilla",
+    "tournament": "LaLiga EA Sports",
+    "flag": "img/flags/es.svg",
+    "homeTeam": "Elche",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "awayTeam": "Sevilla",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "utcKickoff": "2026-12-11T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Movistar Plus+",
+        "channel": "Movistar Plus+"
+      },
+      {
+        "name": "Fuente 2 DAZN LaLiga",
+        "channel": "DAZN LaLiga"
+      },
+      {
+        "name": "Fuente 3 ESPN Deportes",
+        "channel": "ESPN Deportes"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Martínez Valero",
+    "category": "espana",
+    "votes": {
+      "team1": 2000,
+      "draw": 575,
+      "team2": 2025
+    }
+  },
+  {
     "id": "espn-401938064",
     "slug": "aurora-vs-blooming",
     "tournament": "División Profesional Bolivia",
@@ -1099,6 +1139,82 @@ window.LIBREGOL_MATCHES = [
       "team1": 2800,
       "draw": 825,
       "team2": 2325
+    }
+  },
+  {
+    "id": "espn-401936453",
+    "slug": "alianza-lima-vs-universitario",
+    "tournament": "Liga 1 MAX",
+    "flag": "img/flags/pe.svg",
+    "homeTeam": "Alianza Lima",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2680.png",
+    "awayTeam": "Universitario",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2685.png",
+    "utcKickoff": "2026-12-13T22:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Liga 1 MAX HD",
+        "channel": "Liga 1 MAX HD"
+      },
+      {
+        "name": "Fuente 2 Liga 1 Play",
+        "channel": "Liga 1 Play"
+      },
+      {
+        "name": "Fuente 3 Gol Perú HD",
+        "channel": "Gol Perú HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Alejandro Villanueva",
+    "category": "peru",
+    "votes": {
+      "team1": 2560,
+      "draw": 750,
+      "team2": 2475
+    }
+  },
+  {
+    "id": "espn-401940753",
+    "slug": "independiente-santa-fe-vs-atletico-bucaramanga",
+    "tournament": "Liga BetPlay",
+    "flag": "img/flags/co.svg",
+    "homeTeam": "Independiente Santa Fe",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
+    "awayTeam": "Atlético Bucaramanga",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
+    "utcKickoff": "2026-12-13T23:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Win Sports+",
+        "channel": "Win Sports+"
+      },
+      {
+        "name": "Fuente 2 Win Sports Online",
+        "channel": "Win Sports Online"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Nemesio Camacho El Campín",
+    "category": "colombia",
+    "votes": {
+      "team1": 3360,
+      "draw": 1000,
+      "team2": 3000
     }
   },
   {
