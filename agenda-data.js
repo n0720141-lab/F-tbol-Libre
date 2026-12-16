@@ -1,20 +1,20 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-15 04:37:51Z
+ * Last Updated: 2026-12-16 03:31:12Z
  */
 
 window.LIBREGOL_MATCHES = [
   {
-    "id": "espn-401932185",
-    "slug": "manchester-city-vs-bradford-city",
+    "id": "espn-401932163",
+    "slug": "crystal-palace-vs-sunderland",
     "tournament": "EFL Cup",
     "flag": "img/flags/england.svg",
-    "homeTeam": "Manchester City",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-    "awayTeam": "Bradford City",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
-    "utcKickoff": "2026-12-15T20:00Z",
+    "homeTeam": "Crystal Palace",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "awayTeam": "Sunderland",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "utcKickoff": "2026-12-16T19:30Z",
     "status": "UPCOMING",
     "minute": "",
     "homeScore": null,
@@ -37,12 +37,52 @@ window.LIBREGOL_MATCHES = [
         "channel": "Directo HD"
       }
     ],
-    "venue": "Etihad Stadium",
+    "venue": "Selhurst Park",
     "category": "europa",
     "votes": {
-      "team1": 2800,
-      "draw": 825,
-      "team2": 2475
+      "team1": 2720,
+      "draw": 800,
+      "team2": 2250
+    }
+  },
+  {
+    "id": "espn-401932187",
+    "slug": "liverpool-vs-afc-bournemouth",
+    "tournament": "EFL Cup",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Liverpool",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "awayTeam": "AFC Bournemouth",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "utcKickoff": "2026-12-16T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 2 HD",
+        "channel": "ESPN 2 HD"
+      },
+      {
+        "name": "Fuente 2 Sky Sports",
+        "channel": "Sky Sports"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Anfield",
+    "category": "europa",
+    "votes": {
+      "team1": 2320,
+      "draw": 675,
+      "team2": 2625
     }
   },
   {
@@ -79,6 +119,86 @@ window.LIBREGOL_MATCHES = [
       "team1": 3200,
       "draw": 950,
       "team2": 3150
+    }
+  },
+  {
+    "id": "espn-401875016",
+    "slug": "frosinone-vs-lazio",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "Frosinone",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+    "awayTeam": "Lazio",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+    "utcKickoff": "2026-12-18T17:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
+      },
+      {
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Stadio Benito Stirpe",
+    "category": "europa",
+    "votes": {
+      "team1": 2320,
+      "draw": 675,
+      "team2": 1875
+    }
+  },
+  {
+    "id": "espn-401874996",
+    "slug": "lecce-vs-internazionale",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "Lecce",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+    "awayTeam": "Internazionale",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+    "utcKickoff": "2026-12-18T19:45Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
+      },
+      {
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Via Del Mare",
+    "category": "europa",
+    "votes": {
+      "team1": 2000,
+      "draw": 575,
+      "team2": 2550
     }
   }
 ];
