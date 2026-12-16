@@ -1,90 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-16 15:08:47Z
+ * Last Updated: 2026-12-16 22:55:52Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401932163",
-    "slug": "crystal-palace-vs-sunderland",
-    "tournament": "EFL Cup",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Crystal Palace",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-    "awayTeam": "Sunderland",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-    "utcKickoff": "2026-12-16T19:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 2 HD",
-        "channel": "ESPN 2 HD"
-      },
-      {
-        "name": "Fuente 2 Sky Sports",
-        "channel": "Sky Sports"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Selhurst Park",
-    "category": "europa",
-    "votes": {
-      "team1": 2720,
-      "draw": 800,
-      "team2": 2250
-    }
-  },
-  {
-    "id": "espn-401932187",
-    "slug": "liverpool-vs-afc-bournemouth",
-    "tournament": "EFL Cup",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Liverpool",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-    "awayTeam": "AFC Bournemouth",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-    "utcKickoff": "2026-12-16T20:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 2 HD",
-        "channel": "ESPN 2 HD"
-      },
-      {
-        "name": "Fuente 2 Sky Sports",
-        "channel": "Sky Sports"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Anfield",
-    "category": "europa",
-    "votes": {
-      "team1": 2320,
-      "draw": 675,
-      "team2": 2625
-    }
-  },
   {
     "id": "espn-401940757",
     "slug": "atletico-bucaramanga-vs-independiente-santa-fe",
