@@ -1,7 +1,7 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-17 14:55:29Z
+ * Last Updated: 2026-12-17 20:21:19Z
  */
 
 window.LIBREGOL_MATCHES = [
@@ -15,8 +15,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Everton",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "utcKickoff": "2026-12-17T20:00Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "21'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
