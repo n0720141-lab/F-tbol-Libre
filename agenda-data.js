@@ -1,50 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-18 14:45:27Z
+ * Last Updated: 2026-12-18 20:22:29Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401875016",
-    "slug": "frosinone-vs-lazio",
-    "tournament": "Serie A",
-    "flag": "img/flags/it.svg",
-    "homeTeam": "Frosinone",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-    "awayTeam": "Lazio",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-    "utcKickoff": "2026-12-18T17:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 Star+ HD",
-        "channel": "Star+ HD"
-      },
-      {
-        "name": "Fuente 3 Disney+ Premium",
-        "channel": "Disney+ Premium"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Stadio Benito Stirpe",
-    "category": "europa",
-    "votes": {
-      "team1": 2320,
-      "draw": 675,
-      "team2": 1875
-    }
-  },
   {
     "id": "espn-401874996",
     "slug": "lecce-vs-internazionale",
@@ -55,8 +15,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Internazionale",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "utcKickoff": "2026-12-18T19:45Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "35'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -326,46 +286,6 @@ window.LIBREGOL_MATCHES = [
     }
   },
   {
-    "id": "espn-401882760",
-    "slug": "osasuna-vs-villarreal",
-    "tournament": "LaLiga EA Sports",
-    "flag": "img/flags/es.svg",
-    "homeTeam": "Osasuna",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-    "awayTeam": "Villarreal",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-    "utcKickoff": "2026-12-19T17:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 Movistar Plus+",
-        "channel": "Movistar Plus+"
-      },
-      {
-        "name": "Fuente 2 DAZN LaLiga",
-        "channel": "DAZN LaLiga"
-      },
-      {
-        "name": "Fuente 3 ESPN Deportes",
-        "channel": "ESPN Deportes"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "El Sadar",
-    "category": "espana",
-    "votes": {
-      "team1": 2160,
-      "draw": 625,
-      "team2": 2250
-    }
-  },
-  {
     "id": "espn-401879200",
     "slug": "liverpool-vs-tottenham-hotspur",
     "tournament": "Premier League",
@@ -403,6 +323,46 @@ window.LIBREGOL_MATCHES = [
       "team1": 2320,
       "draw": 675,
       "team2": 2775
+    }
+  },
+  {
+    "id": "espn-401882760",
+    "slug": "osasuna-vs-villarreal",
+    "tournament": "LaLiga EA Sports",
+    "flag": "img/flags/es.svg",
+    "homeTeam": "Osasuna",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "awayTeam": "Villarreal",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "utcKickoff": "2026-12-19T17:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 Movistar Plus+",
+        "channel": "Movistar Plus+"
+      },
+      {
+        "name": "Fuente 2 DAZN LaLiga",
+        "channel": "DAZN LaLiga"
+      },
+      {
+        "name": "Fuente 3 ESPN Deportes",
+        "channel": "ESPN Deportes"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "El Sadar",
+    "category": "espana",
+    "votes": {
+      "team1": 2160,
+      "draw": 625,
+      "team2": 2250
     }
   },
   {
