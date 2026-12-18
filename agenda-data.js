@@ -1,50 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-17 20:21:19Z
+ * Last Updated: 2026-12-18 04:24:10Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401932186",
-    "slug": "fleetwood-town-vs-everton",
-    "tournament": "EFL Cup",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Fleetwood Town",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-    "awayTeam": "Everton",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-    "utcKickoff": "2026-12-17T20:00Z",
-    "status": "LIVE",
-    "minute": "21'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 2 HD",
-        "channel": "ESPN 2 HD"
-      },
-      {
-        "name": "Fuente 2 Sky Sports",
-        "channel": "Sky Sports"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Highbury Stadium",
-    "category": "europa",
-    "votes": {
-      "team1": 2720,
-      "draw": 800,
-      "team2": 2025
-    }
-  },
   {
     "id": "espn-401875016",
     "slug": "frosinone-vs-lazio",
