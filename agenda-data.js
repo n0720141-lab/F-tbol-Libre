@@ -1,50 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-18 20:22:29Z
+ * Last Updated: 2026-12-19 04:17:58Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401874996",
-    "slug": "lecce-vs-internazionale",
-    "tournament": "Serie A",
-    "flag": "img/flags/it.svg",
-    "homeTeam": "Lecce",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-    "awayTeam": "Internazionale",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-    "utcKickoff": "2026-12-18T19:45Z",
-    "status": "LIVE",
-    "minute": "35'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 Star+ HD",
-        "channel": "Star+ HD"
-      },
-      {
-        "name": "Fuente 3 Disney+ Premium",
-        "channel": "Disney+ Premium"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Via Del Mare",
-    "category": "europa",
-    "votes": {
-      "team1": 2000,
-      "draw": 575,
-      "team2": 2550
-    }
-  },
   {
     "id": "espn-401879203",
     "slug": "brentford-vs-newcastle-united",
@@ -123,6 +83,46 @@ window.LIBREGOL_MATCHES = [
       "team1": 2160,
       "draw": 625,
       "team2": 2700
+    }
+  },
+  {
+    "id": "espn-401874973",
+    "slug": "sassuolo-vs-parma",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "Sassuolo",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+    "awayTeam": "Parma",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+    "utcKickoff": "2026-12-19T14:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
+      },
+      {
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Mapei Stadium",
+    "category": "europa",
+    "votes": {
+      "team1": 2240,
+      "draw": 650,
+      "team2": 1875
     }
   },
   {
@@ -286,6 +286,46 @@ window.LIBREGOL_MATCHES = [
     }
   },
   {
+    "id": "espn-401875044",
+    "slug": "ac-milan-vs-como",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "AC Milan",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+    "awayTeam": "Como",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+    "utcKickoff": "2026-12-19T17:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
+      },
+      {
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "San Siro",
+    "category": "europa",
+    "votes": {
+      "team1": 2240,
+      "draw": 650,
+      "team2": 1800
+    }
+  },
+  {
     "id": "espn-401879200",
     "slug": "liverpool-vs-tottenham-hotspur",
     "tournament": "Premier League",
@@ -363,6 +403,46 @@ window.LIBREGOL_MATCHES = [
       "team1": 2160,
       "draw": 625,
       "team2": 2250
+    }
+  },
+  {
+    "id": "espn-401874813",
+    "slug": "as-roma-vs-juventus",
+    "tournament": "Serie A",
+    "flag": "img/flags/it.svg",
+    "homeTeam": "AS Roma",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+    "awayTeam": "Juventus",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+    "utcKickoff": "2026-12-19T19:45Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 Star+ HD",
+        "channel": "Star+ HD"
+      },
+      {
+        "name": "Fuente 3 Disney+ Premium",
+        "channel": "Disney+ Premium"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Olimpico",
+    "category": "europa",
+    "votes": {
+      "team1": 2160,
+      "draw": 625,
+      "team2": 2100
     }
   },
   {
