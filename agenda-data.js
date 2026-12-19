@@ -1,7 +1,7 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-19 04:17:58Z
+ * Last Updated: 2026-12-19 13:54:28Z
  */
 
 window.LIBREGOL_MATCHES = [
@@ -15,8 +15,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Newcastle United",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
     "utcKickoff": "2026-12-19T12:30Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "64'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -55,8 +55,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Racing Santander",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
     "utcKickoff": "2026-12-19T13:00Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "45'+3'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
