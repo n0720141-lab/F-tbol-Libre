@@ -1,7 +1,7 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-24 15:29:13Z
+ * Last Updated: 2026-12-24 21:05:36Z
  */
 
 window.LIBREGOL_MATCHES = [
