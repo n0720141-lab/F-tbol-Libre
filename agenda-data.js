@@ -1,90 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-27 15:08:33Z
+ * Last Updated: 2026-12-27 20:27:01Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401878736",
-    "slug": "coventry-city-vs-chelsea",
-    "tournament": "Premier League",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Coventry City",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-    "awayTeam": "Chelsea",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-    "utcKickoff": "2026-12-27T14:00Z",
-    "status": "LIVE",
-    "minute": "51'",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 DAZN 1",
-        "channel": "DAZN 1"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Coventry Building Society Arena",
-    "category": "europa",
-    "votes": {
-      "team1": 2640,
-      "draw": 775,
-      "team2": 2025
-    }
-  },
-  {
-    "id": "espn-401879195",
-    "slug": "manchester-united-vs-nottingham-forest",
-    "tournament": "Premier League",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Manchester United",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "awayTeam": "Nottingham Forest",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-    "utcKickoff": "2026-12-27T16:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 DAZN 1",
-        "channel": "DAZN 1"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Old Trafford",
-    "category": "europa",
-    "votes": {
-      "team1": 2960,
-      "draw": 875,
-      "team2": 2775
-    }
-  },
   {
     "id": "espn-401878735",
     "slug": "crystal-palace-vs-arsenal",
@@ -95,8 +15,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Arsenal",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "utcKickoff": "2026-12-27T19:00Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "70'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
