@@ -1,22 +1,22 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-27 20:27:01Z
+ * Last Updated: 2026-12-28 05:12:13Z
  */
 
 window.LIBREGOL_MATCHES = [
   {
-    "id": "espn-401878735",
-    "slug": "crystal-palace-vs-arsenal",
+    "id": "espn-401879190",
+    "slug": "hull-city-vs-leeds-united",
     "tournament": "Premier League",
     "flag": "img/flags/england.svg",
-    "homeTeam": "Crystal Palace",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-    "awayTeam": "Arsenal",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "utcKickoff": "2026-12-27T19:00Z",
-    "status": "LIVE",
-    "minute": "70'",
+    "homeTeam": "Hull City",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "awayTeam": "Leeds United",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "utcKickoff": "2026-12-29T19:30Z",
+    "status": "UPCOMING",
+    "minute": "",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -37,12 +37,92 @@ window.LIBREGOL_MATCHES = [
         "channel": "Directo HD"
       }
     ],
-    "venue": "Selhurst Park",
+    "venue": "The MKM Stadium",
     "category": "europa",
     "votes": {
-      "team1": 2720,
-      "draw": 800,
-      "team2": 2025
+      "team1": 2320,
+      "draw": 675,
+      "team2": 2400
+    }
+  },
+  {
+    "id": "espn-401879186",
+    "slug": "tottenham-hotspur-vs-brighton-hove-albion",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Tottenham Hotspur",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "awayTeam": "Brighton & Hove Albion",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "utcKickoff": "2026-12-29T19:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Tottenham Hotspur Stadium",
+    "category": "europa",
+    "votes": {
+      "team1": 2960,
+      "draw": 875,
+      "team2": 3150
+    }
+  },
+  {
+    "id": "espn-401879192",
+    "slug": "everton-vs-manchester-city",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Everton",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "awayTeam": "Manchester City",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "utcKickoff": "2026-12-29T20:15Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Hill Dickinson Stadium",
+    "category": "europa",
+    "votes": {
+      "team1": 2160,
+      "draw": 625,
+      "team2": 2625
     }
   },
   {
