@@ -1,210 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-30 15:51:03Z
+ * Last Updated: 2026-12-30 21:51:50Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401878730",
-    "slug": "coventry-city-vs-brentford",
-    "tournament": "Premier League",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Coventry City",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-    "awayTeam": "Brentford",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-    "utcKickoff": "2026-12-30T19:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 DAZN 1",
-        "channel": "DAZN 1"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Coventry Building Society Arena",
-    "category": "europa",
-    "votes": {
-      "team1": 2640,
-      "draw": 775,
-      "team2": 2175
-    }
-  },
-  {
-    "id": "espn-401879193",
-    "slug": "crystal-palace-vs-afc-bournemouth",
-    "tournament": "Premier League",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Crystal Palace",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-    "awayTeam": "AFC Bournemouth",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-    "utcKickoff": "2026-12-30T19:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 DAZN 1",
-        "channel": "DAZN 1"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Selhurst Park",
-    "category": "europa",
-    "votes": {
-      "team1": 2720,
-      "draw": 800,
-      "team2": 2625
-    }
-  },
-  {
-    "id": "espn-401879191",
-    "slug": "fulham-vs-arsenal",
-    "tournament": "Premier League",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Fulham",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-    "awayTeam": "Arsenal",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "utcKickoff": "2026-12-30T19:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 DAZN 1",
-        "channel": "DAZN 1"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Craven Cottage",
-    "category": "europa",
-    "votes": {
-      "team1": 2080,
-      "draw": 600,
-      "team2": 2025
-    }
-  },
-  {
-    "id": "espn-401879188",
-    "slug": "manchester-united-vs-sunderland",
-    "tournament": "Premier League",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Manchester United",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "awayTeam": "Sunderland",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-    "utcKickoff": "2026-12-30T19:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 DAZN 1",
-        "channel": "DAZN 1"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Old Trafford",
-    "category": "europa",
-    "votes": {
-      "team1": 2960,
-      "draw": 875,
-      "team2": 2250
-    }
-  },
-  {
-    "id": "espn-401879187",
-    "slug": "newcastle-united-vs-nottingham-forest",
-    "tournament": "Premier League",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Newcastle United",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-    "awayTeam": "Nottingham Forest",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-    "utcKickoff": "2026-12-30T19:30Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 DAZN 1",
-        "channel": "DAZN 1"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "St. James' Park",
-    "category": "europa",
-    "votes": {
-      "team1": 2880,
-      "draw": 850,
-      "team2": 2775
-    }
-  },
   {
     "id": "espn-401879194",
     "slug": "aston-villa-vs-liverpool",
@@ -215,8 +15,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Liverpool",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "utcKickoff": "2026-12-30T20:15Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "71'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
@@ -255,8 +55,8 @@ window.LIBREGOL_MATCHES = [
     "awayTeam": "Chelsea",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "utcKickoff": "2026-12-30T20:15Z",
-    "status": "UPCOMING",
-    "minute": "",
+    "status": "LIVE",
+    "minute": "79'",
     "homeScore": null,
     "awayScore": null,
     "channels": [
