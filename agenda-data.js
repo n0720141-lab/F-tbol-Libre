@@ -1,7 +1,7 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2026-12-31 16:02:49Z
+ * Last Updated: 2027-01-01 01:14:45Z
  */
 
 window.LIBREGOL_MATCHES = [
@@ -2723,6 +2723,294 @@ window.LIBREGOL_MATCHES = [
       "team1": 3120,
       "draw": 925,
       "team2": 2775
+    }
+  },
+  {
+    "id": "espn-401957461",
+    "slug": "audax-italiano-vs-huachipato",
+    "tournament": "Primera División Chile",
+    "flag": "img/flags/cl.svg",
+    "homeTeam": "Audax Italiano",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4138.png",
+    "awayTeam": "Huachipato",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4134.png",
+    "utcKickoff": "2027-01-31T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 TNT Sports Chile",
+        "channel": "TNT Sports Chile"
+      },
+      {
+        "name": "Fuente 2 Estadio TNT",
+        "channel": "Estadio TNT"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Principal",
+    "category": "chile",
+    "votes": {
+      "team1": 2720,
+      "draw": 800,
+      "team2": 2250
+    }
+  },
+  {
+    "id": "espn-401957621",
+    "slug": "cobreloa-vs-colo-colo",
+    "tournament": "Primera División Chile",
+    "flag": "img/flags/cl.svg",
+    "homeTeam": "Cobreloa",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2678.png",
+    "awayTeam": "Colo Colo",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2688.png",
+    "utcKickoff": "2027-01-31T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 TNT Sports Chile",
+        "channel": "TNT Sports Chile"
+      },
+      {
+        "name": "Fuente 2 Estadio TNT",
+        "channel": "Estadio TNT"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Principal",
+    "category": "chile",
+    "votes": {
+      "team1": 2240,
+      "draw": 650,
+      "team2": 2175
+    }
+  },
+  {
+    "id": "espn-401957619",
+    "slug": "cobresal-vs-la-serena",
+    "tournament": "Primera División Chile",
+    "flag": "img/flags/cl.svg",
+    "homeTeam": "Cobresal",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4133.png",
+    "awayTeam": "La Serena",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4137.png",
+    "utcKickoff": "2027-01-31T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 TNT Sports Chile",
+        "channel": "TNT Sports Chile"
+      },
+      {
+        "name": "Fuente 2 Estadio TNT",
+        "channel": "Estadio TNT"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Principal",
+    "category": "chile",
+    "votes": {
+      "team1": 2240,
+      "draw": 650,
+      "team2": 2175
+    }
+  },
+  {
+    "id": "espn-401957462",
+    "slug": "coquimbo-unido-vs-deportes-limache",
+    "tournament": "Primera División Chile",
+    "flag": "img/flags/cl.svg",
+    "homeTeam": "Coquimbo Unido",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8186.png",
+    "awayTeam": "Deportes Limache",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19195.png",
+    "utcKickoff": "2027-01-31T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 TNT Sports Chile",
+        "channel": "TNT Sports Chile"
+      },
+      {
+        "name": "Fuente 2 Estadio TNT",
+        "channel": "Estadio TNT"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Principal",
+    "category": "chile",
+    "votes": {
+      "team1": 2720,
+      "draw": 800,
+      "team2": 2700
+    }
+  },
+  {
+    "id": "espn-401957620",
+    "slug": "deportes-concepcion-vs-universidad-catolica",
+    "tournament": "Primera División Chile",
+    "flag": "img/flags/cl.svg",
+    "homeTeam": "Deportes Concepcion",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8110.png",
+    "awayTeam": "Universidad Católica",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/885.png",
+    "utcKickoff": "2027-01-31T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 TNT Sports Chile",
+        "channel": "TNT Sports Chile"
+      },
+      {
+        "name": "Fuente 2 Estadio TNT",
+        "channel": "Estadio TNT"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Principal",
+    "category": "chile",
+    "votes": {
+      "team1": 3120,
+      "draw": 925,
+      "team2": 3000
+    }
+  },
+  {
+    "id": "espn-401957463",
+    "slug": "everton-cd-vs-san-luis",
+    "tournament": "Primera División Chile",
+    "flag": "img/flags/cl.svg",
+    "homeTeam": "Everton CD",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4129.png",
+    "awayTeam": "San Luis",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10143.png",
+    "utcKickoff": "2027-01-31T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 TNT Sports Chile",
+        "channel": "TNT Sports Chile"
+      },
+      {
+        "name": "Fuente 2 Estadio TNT",
+        "channel": "Estadio TNT"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Principal",
+    "category": "chile",
+    "votes": {
+      "team1": 2400,
+      "draw": 700,
+      "team2": 2100
+    }
+  },
+  {
+    "id": "espn-401957618",
+    "slug": "o-higgins-vs-nublense",
+    "tournament": "Primera División Chile",
+    "flag": "img/flags/cl.svg",
+    "homeTeam": "O'Higgins",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6072.png",
+    "awayTeam": "Ñublense",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7427.png",
+    "utcKickoff": "2027-01-31T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 TNT Sports Chile",
+        "channel": "TNT Sports Chile"
+      },
+      {
+        "name": "Fuente 2 Estadio TNT",
+        "channel": "Estadio TNT"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Principal",
+    "category": "chile",
+    "votes": {
+      "team1": 2320,
+      "draw": 675,
+      "team2": 2100
+    }
+  },
+  {
+    "id": "espn-401957355",
+    "slug": "palestino-vs-universidad-de-chile",
+    "tournament": "Primera División Chile",
+    "flag": "img/flags/cl.svg",
+    "homeTeam": "Palestino",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4422.png",
+    "awayTeam": "Universidad de Chile",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4139.png",
+    "utcKickoff": "2027-01-31T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 TNT Sports Chile",
+        "channel": "TNT Sports Chile"
+      },
+      {
+        "name": "Fuente 2 Estadio TNT",
+        "channel": "Estadio TNT"
+      },
+      {
+        "name": "Fuente 3 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Principal",
+    "category": "chile",
+    "votes": {
+      "team1": 2320,
+      "draw": 675,
+      "team2": 3000
     }
   },
   {
