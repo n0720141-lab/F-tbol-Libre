@@ -1,7 +1,7 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2027-01-01 01:14:45Z
+ * Last Updated: 2027-01-01 12:16:07Z
  */
 
 window.LIBREGOL_MATCHES = [
@@ -2003,6 +2003,606 @@ window.LIBREGOL_MATCHES = [
       "team1": 2480,
       "draw": 725,
       "team2": 2325
+    }
+  },
+  {
+    "id": "espn-401949766",
+    "slug": "argentinos-juniors-vs-gimnasia-mendoza",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Argentinos Juniors",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3.png",
+    "awayTeam": "Gimnasia (Mendoza)",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11972.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Diego Armando Maradona",
+    "category": "argentina",
+    "votes": {
+      "team1": 3040,
+      "draw": 900,
+      "team2": 2850
+    }
+  },
+  {
+    "id": "espn-401949782",
+    "slug": "central-cordoba-santiago-del-estero-vs-defensa-y-justicia",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Central Córdoba (Santiago del Estero)",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11989.png",
+    "awayTeam": "Defensa y Justicia",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8950.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Alfredo Terrera",
+    "category": "argentina",
+    "votes": {
+      "team1": 4560,
+      "draw": 1375,
+      "team2": 2850
+    }
+  },
+  {
+    "id": "espn-401950048",
+    "slug": "deportivo-madryn-vs-independiente",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Deportivo Madryn",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18260.png",
+    "awayTeam": "Independiente",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Coliseo del Golfo",
+    "category": "argentina",
+    "votes": {
+      "team1": 2880,
+      "draw": 850,
+      "team2": 2475
+    }
+  },
+  {
+    "id": "espn-401949750",
+    "slug": "deportivo-riestra-vs-rosario-central",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Deportivo Riestra",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17702.png",
+    "awayTeam": "Rosario Central",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Guillermo Laza",
+    "category": "argentina",
+    "votes": {
+      "team1": 2960,
+      "draw": 875,
+      "team2": 2625
+    }
+  },
+  {
+    "id": "espn-401949773",
+    "slug": "estudiantes-de-la-plata-vs-boca-juniors",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Estudiantes de La Plata",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8.png",
+    "awayTeam": "Boca Juniors",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Jorge Luis Hirschi",
+    "category": "argentina",
+    "votes": {
+      "team1": 3440,
+      "draw": 1025,
+      "team2": 2400
+    }
+  },
+  {
+    "id": "espn-401949756",
+    "slug": "huracan-vs-banfield",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Huracán",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10.png",
+    "awayTeam": "Banfield",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/235.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Tomás Adolfo Ducó",
+    "category": "argentina",
+    "votes": {
+      "team1": 2160,
+      "draw": 625,
+      "team2": 2100
+    }
+  },
+  {
+    "id": "espn-401949768",
+    "slug": "independiente-rivadavia-vs-platense",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Independiente Rivadavia",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9744.png",
+    "awayTeam": "Platense",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Bautista Gargantini",
+    "category": "argentina",
+    "votes": {
+      "team1": 3440,
+      "draw": 1025,
+      "team2": 2100
+    }
+  },
+  {
+    "id": "espn-401949753",
+    "slug": "lanus-vs-san-lorenzo",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Lanús",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/12.png",
+    "awayTeam": "San Lorenzo",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Ciudad de Lanús",
+    "category": "argentina",
+    "votes": {
+      "team1": 2000,
+      "draw": 575,
+      "team2": 2325
+    }
+  },
+  {
+    "id": "espn-401949774",
+    "slug": "newell-s-old-boys-vs-barracas-central",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Newell's Old Boys",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/14.png",
+    "awayTeam": "Barracas Central",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10060.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Marcelo Bielsa",
+    "category": "argentina",
+    "votes": {
+      "team1": 2960,
+      "draw": 875,
+      "team2": 2700
+    }
+  },
+  {
+    "id": "espn-401949767",
+    "slug": "racing-club-vs-godoy-cruz-antonio-tomba",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Racing Club",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/15.png",
+    "awayTeam": "Godoy Cruz Antonio Tomba",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6756.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Presidente Perón (Cilindro de Avellaneda)",
+    "category": "argentina",
+    "votes": {
+      "team1": 2480,
+      "draw": 725,
+      "team2": 3300
+    }
+  },
+  {
+    "id": "espn-401949769",
+    "slug": "river-plate-vs-gimnasia-la-plata",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "River Plate",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
+    "awayTeam": "Gimnasia La Plata",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Estadio Más Monumental",
+    "category": "argentina",
+    "votes": {
+      "team1": 2480,
+      "draw": 725,
+      "team2": 2775
+    }
+  },
+  {
+    "id": "espn-401949787",
+    "slug": "sarmiento-junin-vs-atletico-tucuman",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Sarmiento (Junín)",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10158.png",
+    "awayTeam": "Atlético Tucumán",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9785.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Eva Perón",
+    "category": "argentina",
+    "votes": {
+      "team1": 2960,
+      "draw": 875,
+      "team2": 2700
+    }
+  },
+  {
+    "id": "espn-401949755",
+    "slug": "talleres-cordoba-vs-instituto-cordoba",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Talleres (Córdoba)",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19.png",
+    "awayTeam": "Instituto (Córdoba)",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2975.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Mario Alberto Kempes",
+    "category": "argentina",
+    "votes": {
+      "team1": 3040,
+      "draw": 900,
+      "team2": 2925
+    }
+  },
+  {
+    "id": "espn-401949771",
+    "slug": "tigre-vs-velez-sarsfield",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Tigre",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7767.png",
+    "awayTeam": "Vélez Sarsfield",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Monumental de Victoria (José Dellagiovanna)",
+    "category": "argentina",
+    "votes": {
+      "team1": 2000,
+      "draw": 575,
+      "team2": 2625
+    }
+  },
+  {
+    "id": "espn-401949752",
+    "slug": "union-santa-fe-vs-belgrano-cordoba",
+    "tournament": "Liga Profesional",
+    "flag": "img/flags/ar.svg",
+    "homeTeam": "Unión (Santa Fe)",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20.png",
+    "awayTeam": "Belgrano (Córdoba)",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4.png",
+    "utcKickoff": "2027-01-24T20:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN Premium HD",
+        "channel": "ESPN Premium HD"
+      },
+      {
+        "name": "Fuente 2 TNT Sports HD",
+        "channel": "TNT Sports HD"
+      },
+      {
+        "name": "Fuente 3 TyC Sports",
+        "channel": "TyC Sports"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "15 de Abril",
+    "category": "argentina",
+    "votes": {
+      "team1": 2880,
+      "draw": 850,
+      "team2": 2850
     }
   },
   {
