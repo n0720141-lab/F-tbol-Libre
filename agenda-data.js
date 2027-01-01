@@ -1,50 +1,10 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2027-01-01 12:16:07Z
+ * Last Updated: 2027-01-01 21:59:26Z
  */
 
 window.LIBREGOL_MATCHES = [
-  {
-    "id": "espn-401879182",
-    "slug": "leeds-united-vs-everton",
-    "tournament": "Premier League",
-    "flag": "img/flags/england.svg",
-    "homeTeam": "Leeds United",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-    "awayTeam": "Everton",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-    "utcKickoff": "2027-01-01T20:00Z",
-    "status": "UPCOMING",
-    "minute": "",
-    "homeScore": null,
-    "awayScore": null,
-    "channels": [
-      {
-        "name": "Fuente 1 ESPN 1 HD",
-        "channel": "ESPN 1 HD"
-      },
-      {
-        "name": "Fuente 2 DAZN 1",
-        "channel": "DAZN 1"
-      },
-      {
-        "name": "Fuente 3 Disney+ HD",
-        "channel": "Disney+ HD"
-      },
-      {
-        "name": "Fuente 4 Directo HD",
-        "channel": "Directo HD"
-      }
-    ],
-    "venue": "Elland Road",
-    "category": "europa",
-    "votes": {
-      "team1": 2560,
-      "draw": 750,
-      "team2": 2025
-    }
-  },
   {
     "id": "espn-401875057",
     "slug": "cagliari-vs-genoa",
