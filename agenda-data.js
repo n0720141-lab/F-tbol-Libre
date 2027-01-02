@@ -1,7 +1,7 @@
 /**
  * Fútbol Libre Full HD — Live Matches Feed (Auto-Synced via Pipeline)
  * Based on LIBREGOL_LIVE_19_SEP
- * Last Updated: 2027-01-01 21:59:26Z
+ * Last Updated: 2027-01-02 05:14:45Z
  */
 
 window.LIBREGOL_MATCHES = [
@@ -43,6 +43,46 @@ window.LIBREGOL_MATCHES = [
       "team1": 2240,
       "draw": 650,
       "team2": 1875
+    }
+  },
+  {
+    "id": "espn-401878728",
+    "slug": "brighton-hove-albion-vs-manchester-united",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Brighton & Hove Albion",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "awayTeam": "Manchester United",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "utcKickoff": "2027-01-02T12:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "American Express Stadium",
+    "category": "europa",
+    "votes": {
+      "team1": 3360,
+      "draw": 1000,
+      "team2": 2775
     }
   },
   {
@@ -166,6 +206,206 @@ window.LIBREGOL_MATCHES = [
     }
   },
   {
+    "id": "espn-401879185",
+    "slug": "arsenal-vs-ipswich-town",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Arsenal",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "awayTeam": "Ipswich Town",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "utcKickoff": "2027-01-02T15:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Emirates Stadium",
+    "category": "europa",
+    "votes": {
+      "team1": 2160,
+      "draw": 625,
+      "team2": 2400
+    }
+  },
+  {
+    "id": "espn-401879184",
+    "slug": "brentford-vs-crystal-palace",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Brentford",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "awayTeam": "Crystal Palace",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "utcKickoff": "2027-01-02T15:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Gtech Community Stadium",
+    "category": "europa",
+    "votes": {
+      "team1": 2320,
+      "draw": 675,
+      "team2": 2550
+    }
+  },
+  {
+    "id": "espn-401879181",
+    "slug": "liverpool-vs-coventry-city",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Liverpool",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "awayTeam": "Coventry City",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "utcKickoff": "2027-01-02T15:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Anfield",
+    "category": "europa",
+    "votes": {
+      "team1": 2320,
+      "draw": 675,
+      "team2": 2475
+    }
+  },
+  {
+    "id": "espn-401879179",
+    "slug": "nottingham-forest-vs-fulham",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Nottingham Forest",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "awayTeam": "Fulham",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "utcKickoff": "2027-01-02T15:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "The City Ground",
+    "category": "europa",
+    "votes": {
+      "team1": 2960,
+      "draw": 875,
+      "team2": 1950
+    }
+  },
+  {
+    "id": "espn-401879178",
+    "slug": "sunderland-vs-hull-city",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "Sunderland",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "awayTeam": "Hull City",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "utcKickoff": "2027-01-02T15:00Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Stadium of Light",
+    "category": "europa",
+    "votes": {
+      "team1": 2400,
+      "draw": 700,
+      "team2": 2175
+    }
+  },
+  {
     "id": "espn-401882753",
     "slug": "levante-vs-valencia",
     "tournament": "LaLiga EA Sports",
@@ -283,6 +523,46 @@ window.LIBREGOL_MATCHES = [
       "team1": 2640,
       "draw": 775,
       "team2": 2025
+    }
+  },
+  {
+    "id": "espn-401878729",
+    "slug": "afc-bournemouth-vs-aston-villa",
+    "tournament": "Premier League",
+    "flag": "img/flags/england.svg",
+    "homeTeam": "AFC Bournemouth",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "awayTeam": "Aston Villa",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "utcKickoff": "2027-01-02T17:30Z",
+    "status": "UPCOMING",
+    "minute": "",
+    "homeScore": null,
+    "awayScore": null,
+    "channels": [
+      {
+        "name": "Fuente 1 ESPN 1 HD",
+        "channel": "ESPN 1 HD"
+      },
+      {
+        "name": "Fuente 2 DAZN 1",
+        "channel": "DAZN 1"
+      },
+      {
+        "name": "Fuente 3 Disney+ HD",
+        "channel": "Disney+ HD"
+      },
+      {
+        "name": "Fuente 4 Directo HD",
+        "channel": "Directo HD"
+      }
+    ],
+    "venue": "Vitality Stadium",
+    "category": "europa",
+    "votes": {
+      "team1": 2800,
+      "draw": 825,
+      "team2": 2325
     }
   },
   {
